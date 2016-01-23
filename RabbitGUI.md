@@ -10,7 +10,7 @@ BaseBehaviourEditor for BetterBehaviour
 BaseScriptableObjectEditor or BetterScriptableObjectEditor for Better Scriptable Object
 
 In there just override OnGUI() and start populating with ui instructions just as with 
-GUILayout, but using** gui** .
+GUILayout, but using **gui** .
 
 RabbitGUI mimics GUILayout pretty well, many of standard things like buttons work the same way,
 but there are exceptions.
