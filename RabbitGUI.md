@@ -50,3 +50,20 @@ using(gui.ColorBlock(Color.red))
 }
 ```
 
+#State
+Unity:
+```csharp
+var old = GUI.enabled;
+GUI.enabled = x > y;
+// code..
+GUI.enabled = old;
+```
+Rabbit:
+```csharp
+using(gui.State(x > y))
+{
+ // code..
+}
+
+```
+
