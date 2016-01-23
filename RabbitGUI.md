@@ -23,11 +23,11 @@ GUILayout.BeginHorizontal();
 {
     // code
 }
-GUILayout.EndHorizontal();`
+GUILayout.EndHorizontal();
 
 Rabbit:
 using(gui.Horizontal())
 {
     // code
 }
-
+```
