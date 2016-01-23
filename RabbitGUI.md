@@ -32,3 +32,21 @@ using(gui.Horizontal())
     // code
 }
 ```
+
+# Color
+
+Unity:
+```csharp
+var old = GUI.color;
+GUI.color = Color.red;
+// code..
+GUI.color = old;
+```
+Rabbit:
+```csharp
+using(gui.ColorBlock(Color.red))
+{
+ // code..
+}
+```
+
