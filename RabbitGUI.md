@@ -24,8 +24,9 @@ GUILayout.BeginHorizontal();
     // code
 }
 GUILayout.EndHorizontal();
-
+```
 Rabbit:
+```csharp
 using(gui.Horizontal())
 {
     // code
