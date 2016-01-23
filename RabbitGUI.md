@@ -18,10 +18,13 @@ but there are exceptions.
 # Horizontal/vertical
 
 Unity GUI Layout:
-`GUILayout.BeginHorizontal();
+`GUILayout.BeginHorizontal(); 
+
 {
     // code
+
 }
+
 GUILayout.EndHorizontal();`
 
 Rabbit:
